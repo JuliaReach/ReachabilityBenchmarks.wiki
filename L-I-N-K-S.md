@@ -5,6 +5,7 @@
 
 ## ARCH2018
 
-- [AFF](https://easychair.org/publications/paper/4cGr)
-- [NLN](https://easychair.org/publications/paper/gjfh)
-- [Proceedings](https://easychair.org/publications/volume/ARCH18)
+- [AFF](https://easychair.org/publications/paper/4cGr) report in pdf
+- [NLN](https://easychair.org/publications/paper/gjfh) report in pdf
+- [Proceedings](https://easychair.org/publications/volume/ARCH18) link to all papers in pdf
+- [ARCH-COMP](https://gitlab.com/goranf/ARCH-COMP) gitlab repo with all the RE of all years
