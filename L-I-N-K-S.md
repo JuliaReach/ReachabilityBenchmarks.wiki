@@ -1,3 +1,5 @@
+- [Theses on Formal Verification of Dynamical Systems](https://github.com/JuliaReach/Reachability.jl/wiki/References#theses) (incomplete!)
+
 ## ARCH2019
 
 - [Friendly Competition](https://cps-vo.org/group/ARCH/FriendlyCompetition)
