@@ -2,7 +2,7 @@
 
 ## ARCH2019
 
-- [Friendly Competition](https://cps-vo.org/group/ARCH/FriendlyCompetition)
+- [Friendly Competition Call for Participation](https://cps-vo.org/group/ARCH/FriendlyCompetition)
 - [Cyber-Physical-Systems - Internet-Of-Things week 2019, Montreal, Canada.](http://cpslab.cs.mcgill.ca/cpsiotweek2019/)
 
 ## ARCH2018
